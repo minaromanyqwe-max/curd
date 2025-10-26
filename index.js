@@ -120,6 +120,40 @@ function xc(){
     alert("FILL OUT THE FORM")
 }
 
+function addBookmark(){ // بدلًا من fill()
+    var nameValid = aadad();
+    var urlValid = aadd();
+
+    if (nameValid && urlValid) {
+        var bookmark = {
+            name: bookmarkName.value,
+            price: websiteUrl.value 
+        };
+        bookmarksList.push(bookmark);
+        localStorage.setItem('bookmarks', JSON.stringify(bookmarksList)); // لا تنسى التخزين
+        displayBookmarks();
+        clearform();
+    } else {
+        alert("Please fix the validation errors before submitting.");
+    }
+}
+
+function xc(){
+    fill(); 
+}
+function visitWebsite(index) {
+    var websiteObject = bookmarksList[index];
+        var url = websiteObject.price;
+        if (!url.startsWith('http://') && !url.startsWith('https://')) {
+        url = 'http://' + url;
+    }
+        window.open(url, '_blank');
+}
+
+function xc(){
+    fill();
+}
+
 
 
 
