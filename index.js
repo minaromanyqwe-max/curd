@@ -88,7 +88,7 @@ bookmarkName.addEventListener("blur",function(){
 )
 
 function aadd(){
-var regex=/^(3[0-9]{3}|[4-9][0-9]{3}|10000)$/;
+var regex=/^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$/;
 
 if(regex.test(websiteUrl.value)){
 if(validationAlert.classList.contains("d-block")){
