@@ -79,6 +79,7 @@ validationname.classList.add("is-invalid");
 if(bookmarkName.classList.contains("is-valid")){
 bookmarkName.classList.remove("is-valid");
 }
+
 }
 }
 
@@ -116,9 +117,6 @@ websiteUrl.addEventListener("blur",function(){
 
 )
 
-function xc(){
-    alert("FILL OUT THE FORM")
-}
 
 function addBookmark(){ // بدلًا من fill()
     var nameValid = aadad();
@@ -136,11 +134,9 @@ function addBookmark(){ // بدلًا من fill()
     } else {
         alert("Please fix the validation errors before submitting.");
     }
+            fill();
 }
 
-function xc(){
-    fill(); 
-}
 function visitWebsite(index) {
     var websiteObject = bookmarksList[index];
         var url = websiteObject.price;
@@ -150,9 +146,6 @@ function visitWebsite(index) {
         window.open(url, '_blank');
 }
 
-function xc(){
-    fill();
-}
 
 
 
